@@ -43,3 +43,17 @@ Thumbs.db
 *.log
 tmp/
 uploads_local/
+
+# Additional secret and credential files
+.envrc
+.secrets/
+secrets/
+credentials.json
+service-account.json
+
+# Local development files
+.vercel/
+# Backup files
+*.backup
+*.bak
+*.tsbuildinfo

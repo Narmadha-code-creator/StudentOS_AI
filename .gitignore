@@ -1,0 +1,42 @@
+# Node dependencies
+node_modules/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build files
+dist/
+dist-ssr/
+coverage/
+.vite/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Android generated files
+.gradle/
+**/android/.gradle/
+**/android/local.properties
+**/android/app/build/
+*.apk
+*.aab
+
+# Backups and temporary files
+*.backup
+*.bak
+*.tsbuildinfo
+
+# IDE and local files
+.vscode/
+.idea/
+.vercel/
+*.log

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">StudentOS AI</string>
+    <string name="title_activity_main">StudentOS AI</string>
+    <string name="package_name">ai.studentos.app</string>
+    <string name="custom_url_scheme">ai.studentos.app</string>
+</resources>

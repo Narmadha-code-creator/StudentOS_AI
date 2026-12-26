@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --color-owl-navy: #17164B;
+  --color-royal-purple: #34218A;
+  --color-owl-violet: #6546D8;
+  --color-lavender: #EAE6FF;
+  --color-sky-tint: #DCEBFF;
+  --color-cyan-glow: #25D8F2;
+  --color-warm-gold: #FFC247;
+  --color-cream: #FFF7E9;
+  --color-app-bg: #F7F8FF;
+  --color-ink: #202044;
+  --color-muted: #74748F;
+  --color-success: #22A06B;
+  --color-warning: #F4B740;
+  --color-error: #E85D75;
+}
+
+:root {
+  font-family: "Inter", system-ui, sans-serif;
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+.dark body {
+  background-color: #0f102b;
+  color: #eef0ff;
+}
+
+/* Reduced-motion-safe subtle Ollie animations */
+@keyframes ollieFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-4px); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ollie-float {
+    animation: ollieFloat 3.6s ease-in-out infinite;
+  }
+}
+
+.ollie-card {
+  background: white;
+  border: 1px solid #e6e4fa;
+  border-radius: 1rem;
+  box-shadow: 0 2px 12px -4px rgba(23, 22, 75, 0.06);
+}
+
+.dark .ollie-card {
+  background: #17183c;
+  border-color: #2b2d63;
+  box-shadow: 0 2px 16px -4px rgba(0, 0, 0, 0.35);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
